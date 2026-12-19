@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-runearc"
+version = "0.1.0"
+description = "LangChain tools for reading and sending email in Runearc inboxes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["langchain-core>=1.0,<2", "runearc>=0.1,<0.2"]
+
+[project.urls]
+Homepage = "https://runearc.com/integrations/langchain"
+Documentation = "https://github.com/runearc-labs/langchain-runearc#readme"
+Repository = "https://github.com/runearc-labs/langchain-runearc"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langchain_runearc"]
+
+[dependency-groups]
+dev = ["pytest>=8", "build", "ruff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
