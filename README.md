@@ -4,13 +4,13 @@ Give a LangChain agent access to its Runearc email inboxes with native tools bui
 
 ## Installation
 
-Install the current source from the public repository:
+Install the published [Python package](https://pypi.org/project/langchain-runearc/):
 
 ```sh
-pip install git+https://github.com/runearc-labs/langchain-runearc.git
+pip install langchain-runearc
 ```
 
-The package is prepared for its first PyPI release. After publication, the equivalent registry install will be `pip install langchain-runearc`.
+To install the latest development source, use `pip install git+https://github.com/runearc-labs/langchain-runearc.git`.
 
 Set `RUNEARC_API_KEY` in your environment. Use a key scoped to the email resources the agent is allowed to access.
 
