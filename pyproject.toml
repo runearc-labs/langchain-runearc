@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-runearc"
-version = "0.1.0"
+version = "0.1.1"
 description = "LangChain tools for reading and sending email in Runearc inboxes."
 readme = "README.md"
 requires-python = ">=3.10"
